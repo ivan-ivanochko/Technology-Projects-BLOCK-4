@@ -3,11 +3,11 @@
 > Fill in every section. Be precise, cite where relevant, and keep it concise.
 
 ## 0) Group & Roles
-- Group members: `Name A`, `Name B`, `Name C`
+- Group members: Ivan, Onyfriy
 - Roles (first half → second half):  
-  - Research Lead: `Name` → `Name`  
-  - Discussion Lead: `Name` → `Name`  
-  - Scribe & Synthesiser: `Name` → `Name`
+  - Research Lead: Ivan, Onyfriy
+  - Discussion Lead: Ivan, Onyfriy
+  - Scribe & Synthesiser: Ivan, Onyfriy
 
 ## 1) Case Summary (≤150 words)
 Key context & facts
@@ -159,11 +159,9 @@ R5 — Complete a Data Protection Impact Assessment (DPIA): Assess the privacy r
 R6 — Limit access and retention: Only authorised staff should access tracking records, and information should be deleted when it is no longer needed.
 
 ## 7) Implementation Notes (optional, ≤120 words)
-- Risks, mitigations, and any monitoring/assurance you propose.
-
+CargoMove should introduce the recommendations gradually. First, the company should review its GPS tracking system and complete a Data Protection Impact Assessment (DPIA). Drivers should receive clear information about what data is collected and how it is used. Access to tracking records should be limited to authorised managers. The company should regularly check whether the system improves safety without unnecessarily affecting employees' privacy. Drivers should also be able to report concerns and give feedback. If problems are identified, the company should review and improve its monitoring policies.
 ## 8) Team Reflection (≤120 words)
-- What worked in collaboration and where you’d improve.
-
+Our group worked together by sharing research, discussing different opinions and dividing tasks between members. We considered both the company's reasons for using GPS tracking and the privacy rights of drivers. Everyone contributed ideas to help us understand the legal, ethical and social issues. One challenge was finding a balance between workplace safety and employee privacy. In the future, we could improve our teamwork by communicating more regularly, organising tasks earlier and checking all sources together. Overall, collaboration helped us develop a balanced conclusion and understand the case from different perspectives.
 ---
 
 ### References
