@@ -3,11 +3,11 @@
 > Fill in every section. Be precise, cite where relevant, and keep it concise.
 
 ## 0) Group & Roles
-- Group members: Ivan, Onyfriy
+- Group members: Ivan, Onufriy
 - Roles (first half → second half):  
-  - Research Lead: Ivan, Onyfriy
-  - Discussion Lead: Ivan, Onyfriy
-  - Scribe & Synthesiser: Ivan, Onyfriy
+  - Research Lead: Ivan, Onufriy
+  - Discussion Lead: Ivan, Onufriy
+  - Scribe & Synthesiser: Ivan, Onufriy
 
 ## 1) Case Summary (≤150 words)
 Key context & facts
